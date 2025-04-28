@@ -1,0 +1,7 @@
+pillow
+transformers
+openai
+replicate
+pygame
+requests
+accelerate
